@@ -8,21 +8,6 @@ title: "Scott Ireton"
   <div class="title-rule"></div>
 </section>
 
-<section id="travel" class="home-section">
-  <div class="title-block">
-    <div class="kicker">Field notes</div>
-    <h2>Hawaii 2025</h2>
-    <div class="title-rule"></div>
-  </div>
-  <img class="feature-photo" src="/assets/falls.jpg" alt="Ho'opi'i Falls swimming hole">
-  <div class="date-list">
-    {% assign trip_posts = site.posts | reverse %}
-    {% for post in trip_posts %}
-      <a href="{{ post.url }}"><span class="date">{{ post.date | date: "%b %-d" }}</span><span class="date-list-title">{{ post.title }}</span></a>
-    {% endfor %}
-  </div>
-</section>
-
 <section id="recipes" class="home-section">
   <div class="title-block">
     <div class="kicker">Kitchen</div>
@@ -54,6 +39,21 @@ title: "Scott Ireton"
   <div class="link-list">
     {% for item in site.family %}
       <a href="{{ item.url }}">{{ item.title }}</a>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="travel" class="home-section">
+  <div class="title-block">
+    <div class="kicker">Field notes</div>
+    <h2>Hawaii 2025</h2>
+    <div class="title-rule"></div>
+  </div>
+  <img class="feature-photo" src="/assets/falls.jpg" alt="Ho'opi'i Falls swimming hole">
+  <div class="date-list">
+    {% assign trip_posts = site.posts | reverse %}
+    {% for post in trip_posts %}
+      <a href="{{ post.url }}"><span class="date">{{ post.date | date: "%b %-d" }}</span><span class="date-list-title">{{ post.title }}</span></a>
     {% endfor %}
   </div>
 </section>
