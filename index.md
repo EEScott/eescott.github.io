@@ -45,30 +45,15 @@ title: "Scott Ireton"
   </div>
 </section>
 
-<section id="projects" class="home-section">
-  <div class="title-block">
-    <div class="kicker">Side project</div>
-    <h2>Buying vs renting calculator</h2>
-    <div class="title-rule"></div>
-  </div>
-  <div class="card">
-    <p>Compare the long-run cost of buying a home against renting and investing the difference.</p>
-    <a class="button" href="/buying-vs-renting-calculator.html">Open the calculator</a>
-  </div>
-</section>
-
 <section id="more" class="home-section">
   <div class="title-block">
-    <div class="kicker">Commonplace</div>
-    <h2>Family and quotes</h2>
+    <div class="kicker">Roots</div>
+    <h2>Family</h2>
     <div class="title-rule"></div>
   </div>
   <div class="link-list">
     {% for item in site.family %}
       <a href="{{ item.url }}">{{ item.title }}</a>
-    {% endfor %}
-    {% for quote in site.quotes %}
-      <a href="{{ quote.url }}">{{ quote.title }} <span class="link-list-meta">Quote</span></a>
     {% endfor %}
   </div>
 </section>

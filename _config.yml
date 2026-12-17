@@ -3,5 +3,8 @@ collections:
     output: true
   family:
     output: true
-  quotes:
-    output: true
+
+# Kept in the repo but not published to the live site.
+exclude:
+  - buying-vs-renting-calculator.html
+  - NASDAQCOM.csv

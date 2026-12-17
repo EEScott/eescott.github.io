@@ -127,7 +127,6 @@ img { max-width: 100%; height: auto; }
 .recipe-links { flex: 3 1 300px; min-width: 0; line-height: 26px; }
 .recipe-links a { display: inline-block; padding: 9px 0; margin-right: 18px; }
 .link-list a { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--rule); }
-.link-list-meta { font: 400 14px/28px var(--sans); color: var(--ink-muted); }
 .card {
   background: var(--paper-raised);
   border: 1px solid var(--rule);
@@ -157,7 +156,7 @@ img { max-width: 100%; height: auto; }
 .prose h1, .prose h2, .prose h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); margin: 32px 0 12px; }
 .prose h1, .prose h2 { font-size: 22px; line-height: 28px; }
 .prose h3 { font-size: 19px; line-height: 26px; }
-/* Recipes, family and quote pages repeat their title as the first heading. */
+/* Recipes and family pages repeat their title as the first heading. */
 .prose:not(.posts) > h1:first-child { display: none; }
 .prose:not(.posts) > h1:first-child + * { margin-top: 0; }
 .prose img { display: block; border-radius: 12px; margin: 8px 0; }

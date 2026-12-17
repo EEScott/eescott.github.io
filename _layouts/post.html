@@ -11,11 +11,6 @@ layout: default
   {% assign back_label = "All recipes" %}
   {% assign back_url = "/#recipes" %}
   {% assign meta = page.category %}
-{% elsif page.collection == "quotes" %}
-  {% assign kicker = "Quote" %}
-  {% assign back_label = "Home" %}
-  {% assign back_url = "/#more" %}
-  {% assign meta = "" %}
 {% else %}
   {% assign kicker = "Family" %}
   {% assign back_label = "Home" %}
