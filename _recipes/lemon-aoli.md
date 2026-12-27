@@ -8,11 +8,11 @@ category: "Sauces & Condiments"
 # Lemon Aoli
 
 ## Ingredients
-1 cup store-bought mayonnaise*
-1 tablespoon fresh lemon juice, plus more to taste
-2 teaspoons fresh lemon zest, plus more to taste
-1 garlic clove, finely grated
-Kosher salt
+- 1 cup store-bought mayonnaise
+- 1 tablespoon fresh lemon juice, plus more to taste
+- 2 teaspoons fresh lemon zest, plus more to taste
+- 1 garlic clove, finely grated
+- Kosher salt
 
 ## Instructions
 
