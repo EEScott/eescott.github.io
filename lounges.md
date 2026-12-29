@@ -24,7 +24,6 @@ reading: true
   <h2>West</h2>
   <div class="date-list">
     <a href="https://waitwhile.com/locations/the-club-sfo" rel="noopener"><span class="date">SFO</span><span class="date-list-title">Terminal 1 near B4</span></a>
-    <a href="https://waitwhile.com/locations/the-club-sjc-a8" rel="noopener"><span class="date">SJC</span><span class="date-list-title">Gate 8</span></a>
     <a href="https://waitwhile.com/locations/the-club-sjc-a15" rel="noopener"><span class="date">SJC</span><span class="date-list-title">Gate 15</span></a>
     <a href="https://waitwhile.com/locations/the-club-las-t1" rel="noopener"><span class="date">LAS</span><span class="date-list-title">Terminal 1 near D33</span></a>
     <a href="https://waitwhile.com/locations/the-club-las-t3" rel="noopener"><span class="date">LAS</span><span class="date-list-title">Terminal 3 near E2</span></a>
