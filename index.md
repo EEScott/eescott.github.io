@@ -56,4 +56,7 @@ title: "Scott Ireton"
       <a href="{{ post.url }}"><span class="date">{{ post.date | date: "%b %-d" }}</span><span class="date-list-title">{{ post.title }}</span></a>
     {% endfor %}
   </div>
+  <div class="link-list">
+    <a href="/lounges/">Airport lounge waitlists</a>
+  </div>
 </section>
