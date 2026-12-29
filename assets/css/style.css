@@ -126,6 +126,29 @@ img { max-width: 100%; height: auto; }
 }
 .recipe-links { flex: 3 1 300px; min-width: 0; line-height: 26px; }
 .recipe-links a { display: inline-block; padding: 9px 0; margin-right: 18px; }
+/* Lounge waitlists */
+.lounge-list { display: flex; flex-direction: column; border-bottom: 1px solid var(--rule); }
+.lounge-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+  text-decoration: none;
+}
+.lounge-name { display: flex; flex-direction: column; min-width: 0; }
+.lounge-title { font-size: 20px; line-height: 26px; color: var(--ink); }
+.lounge-where { font: 400 14px/22px var(--sans); color: var(--ink-muted); }
+.lounge-cta {
+  flex: none;
+  font: 500 14px/22px var(--sans);
+  color: var(--lagoon);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.lounge-list a:hover .lounge-cta { color: var(--lagoon-strong); }
 .link-list a { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--rule); }
 .card {
   background: var(--paper-raised);
